@@ -1,0 +1,4 @@
+USER: hi
+
+BOT: Hello! I'm FinAssist AI, your professional financial advisor. How can I assist you today with budgeting, savings, investments, loans, or taxation queries?
+
